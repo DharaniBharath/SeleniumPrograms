@@ -4,7 +4,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class SeleniumWebdriverCommands
 {
-    public static void main(String[] args) throws InterruptedException {
+    public static void main(String[] args)  {
 
         WebDriver driver=new ChromeDriver();
 
@@ -23,7 +23,7 @@ public class SeleniumWebdriverCommands
 
 
         //finding the elements
-        //driver.findElement(By.id("alert1")).click();
+        // driver.findElement(By.id("alert1")).click();
         //driver.findElement(By.name("q")).sendKeys("Bharath");
         //driver.findElement(By.className("dropbtn")).click();
         //driver.findElement(By.linkText("onlytestingblog")).click();
